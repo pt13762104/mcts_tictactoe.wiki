@@ -1,5 +1,7 @@
 Note: Ran with 10 seconds per move. 1 second is not enough and will result in white winning.
 
+Tested to be able to draw https://www.math10.com/en/math-games/tic-tac-toe/tic-tac-toe.html with a 1 second time limit.
+
 ```
 10 0
 depth 1 nps 766447 sps 59145 nodes 25 pv (4,4) score -2147483648
